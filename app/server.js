@@ -38,6 +38,8 @@ const CSP = [
 
 function resolvePage(pathname) {
   if (pathname === '/' || pathname === '/index.html') return { file: join(SITE_DIR, 'index.html') };
+  const info = pathname.match(/^\/(services|about|faq|contact|blog|terms|privacy|refunds|blog\/[a-z0-9-]+)\/?$/);
+  if (info) return { file: join(SITE_DIR, 'pages', `${info[1]}.html`) };
   if (/^\/admin\/?$/.test(pathname)) return { file: join(PUBLIC, 'admin', 'index.html'), app: true };
   if (/^\/(track|track-form)\/?$/.test(pathname)) return { file: join(PUBLIC, 'track', 'index.html'), app: true };
   if (/^\/account\/?$/.test(pathname)) return { file: join(PUBLIC, 'account', 'index.html'), app: true };

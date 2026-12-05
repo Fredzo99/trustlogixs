@@ -1,0 +1,51 @@
+/* Inner pages. Colours, type and header/footer come from styles.css. */
+.pagehead { position: relative; background: linear-gradient(rgba(29,26,27,.82), rgba(29,26,27,.9)), url("../assets/img/hero-2.png") center / cover; color: #fff; }
+.pagehead > .topbar { background: transparent; padding-top: .6rem; }
+.pagehead > .header--card { position: relative; z-index: 20; }
+.pagehead__body { padding-block: clamp(2.5rem, 1.5rem + 4vw, 5rem); }
+.pagehead h1 { font-family: var(--font-display); font-weight: 800; font-stretch: 88%; font-size: var(--fs-h2); line-height: 1.08; color: #fff; max-width: 22ch; text-wrap: balance; }
+.pagehead__body > p { margin-top: .9rem; font-size: var(--fs-lg); color: rgba(255,255,255,.82); max-width: 60ch; }
+.crumbs { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; font-size: var(--fs-xs); letter-spacing: .1em; text-transform: uppercase; color: var(--rose); }
+.crumbs li:not(:last-child)::after { content: "/"; margin-left: .5rem; opacity: .6; }
+.crumbs [aria-current] { opacity: .7; }
+.crumbs a:hover { color: #fff; }
+
+.post__excerpt { color: var(--text-muted); font-size: var(--fs-sm); }
+
+.reading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 320px); gap: clamp(2rem, 1rem + 4vw, 5rem); align-items: start; }
+.prose { max-width: 72ch; overflow-wrap: break-word; }
+.prose__cover { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); margin-bottom: 2rem; }
+.prose h2, .prose h3 { font-family: var(--font-display); color: var(--ink); line-height: 1.2; margin: 2rem 0 .75rem; scroll-margin-top: 1.5rem; }
+.prose h2 { font-size: clamp(1.3rem, 1.1rem + .8vw, 1.7rem); }
+.prose h3 { font-size: var(--fs-h3); }
+.prose > :first-child { margin-top: 0; }
+.prose p { margin: 0 0 1rem; }
+.prose ul, .prose ol { margin: 0 0 1.25rem; padding-left: 1.25rem; }
+.prose ul { list-style: disc; }
+.prose ol { list-style: decimal; }
+.prose li { margin-bottom: .45rem; }
+.prose li::marker { color: var(--red); }
+.prose a { color: var(--red-deep); text-decoration: underline; }
+
+.side-col { display: grid; gap: 1.25rem; position: sticky; top: 1.5rem; }
+.side-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.4rem; }
+.side-card h2 { font-family: var(--font-display); font-size: 1.05rem; margin: 0 0 .8rem; color: var(--ink); }
+.side-card ul { display: grid; gap: .6rem; font-size: var(--fs-sm); }
+.side-card li a:hover { color: var(--red-deep); }
+.side-card--dark { background: var(--ink); color: rgba(255,255,255,.8); }
+.side-card--dark h2 { color: #fff; }
+.side-card--dark p { margin-bottom: 1rem; font-size: var(--fs-sm); overflow-wrap: anywhere; }
+.side-card--dark p a { color: #fff; text-decoration: underline; }
+
+.contactgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+.contactcard { display: grid; justify-items: start; align-content: start; gap: .5rem; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; overflow-wrap: anywhere; }
+a.contactcard:hover { box-shadow: var(--shadow-lg); }
+.contactcard small { color: var(--text-muted); }
+.note { margin-top: 2.5rem; max-width: 70ch; }
+.note h2 { font-family: var(--font-display); color: var(--ink); margin: 0 0 .75rem; }
+.note ul { list-style: disc; padding-left: 1.25rem; margin-bottom: 1.25rem; }
+.note a { color: var(--red-deep); text-decoration: underline; }
+
+@media (max-width: 1000px) { .contactgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 860px) { .reading { grid-template-columns: minmax(0, 1fr); } .side-col { position: static; } }
+@media (max-width: 520px) { .contactgrid { grid-template-columns: minmax(0, 1fr); } }

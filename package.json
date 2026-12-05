@@ -7,7 +7,8 @@
     "node": ">=22.13"
   },
   "scripts": {
-    "start": "node app/server.js"
+    "start": "node app/server.js",
+    "pages": "node tools/build-pages.mjs"
   },
   "dependencies": {
     "bwip-js": "^4.11.4",

@@ -1,0 +1,13 @@
+/* Tracking and account pages: keeps the site header and footer looking right next to the app's own styles. */
+:where(.pagehead, .footer) a { color: inherit; }
+.pagehead .btn, .footer .btn { border-radius: 999px; min-height: 52px; padding: .85rem 1.5rem; border: 0; }
+.footer h3 { line-height: 1.4; }
+.pagehead h1 { font-size: var(--fs-h2); }
+.trackform { display: flex; gap: 8px; width: min(620px, 100%); margin-top: 1.5rem; padding: 8px; background: #fff; border-radius: 14px; }
+.trackform input { border: 0; min-width: 0; font-weight: 700; letter-spacing: .04em; }
+.trackform .btn { min-height: 43px; white-space: nowrap; }
+main#result, main.account { margin: 32px auto; }
+main#result:empty { margin: 0 auto; min-height: 80px; }
+main.account { min-height: 240px; }
+@media (max-width: 520px) { .trackform { flex-direction: column; } }
+@media (min-width: 1024px) { .pagehead .nav__cta-mobile { display: none; } }
