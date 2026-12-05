@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Track your TrustLogix Global shipment live on the map.">
+  <link rel="icon" href="/assets/img/logo-dark.png">
+  <title>Track your shipment | TrustLogix Global</title>
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/app-static/shared/base.css">
+  <link rel="stylesheet" href="/app-static/track/track.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="/"><img src="/assets/img/logo-light.png" alt="TrustLogix Global, home"></a>
+    <a class="bar__link" href="/">Back to website</a>
+  </header>
+  <section class="hero">
+    <h1>Track your shipment</h1>
+    <form id="form" role="search">
+      <input id="number" name="number" required maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Enter tracking number" aria-label="Tracking number">
+      <button class="btn btn--red" type="submit">Track now</button>
+    </form>
+  </section>
+  <main id="result" aria-live="polite"></main>
+  <footer class="foot"><a href="/account">Customer sign in</a><p id="foot"></p></footer>
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="/app-static/track/track.js"></script>
+</body>
+</html>

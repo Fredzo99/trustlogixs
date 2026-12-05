@@ -1,0 +1,59 @@
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px clamp(16px, 4vw, 48px); background: var(--ink); border-bottom: 4px solid var(--red); }
+.bar img { width: 160px; display: block; }
+.bar__link { color: #fff; font-weight: 700; font-size: 13.5px; }
+.hero { text-align: center; padding: 40px 16px 72px; background: linear-gradient(rgba(29,26,27,.86), rgba(29,26,27,.86)), url("/assets/img/hero-2.png") center / cover; }
+.hero h1 { color: #fff; margin-bottom: 18px; }
+.hero form { display: flex; gap: 8px; width: min(620px, 100%); margin: 0 auto; padding: 8px; background: #fff; border-radius: 14px; }
+.hero input { border: 0; min-width: 0; font-weight: 700; letter-spacing: .04em; }
+.hero .btn { white-space: nowrap; }
+
+main { width: min(1180px, 100% - 28px); margin: -36px auto 60px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+main:empty { margin-top: 0; }
+.message { text-align: center; padding: 26px; background: #fff; border-radius: var(--radius); margin: 0; box-shadow: var(--shadow); }
+.message--error strong { color: var(--red-deep); }
+.summary__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.summary h2 { font-size: clamp(1.3rem, 1rem + 1.6vw, 2rem); letter-spacing: .04em; }
+.label { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.badges { display: flex; gap: 8px; }
+
+.steps { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 24px 0; padding: 0; text-align: center; font-size: 12.5px; font-weight: 700; color: var(--muted); }
+.steps li { position: relative; padding: 28px 4px 0; }
+.steps li::before { content: ""; position: absolute; top: 0; left: 50%; translate: -50% 0; width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 3px solid #C9C4C5; z-index: 1; }
+.steps li:not(:first-child)::after { content: ""; position: absolute; top: 7px; right: 50%; width: 100%; height: 4px; background: var(--line); }
+.steps .done, .steps .now { color: var(--ink); }
+.steps .done::before { background: var(--red); border-color: var(--red); }
+.steps .now::before { border-color: var(--red); box-shadow: 0 0 0 5px rgba(243,10,10,.16); }
+.steps .done::after, .steps .now::after { background: var(--red); }
+
+.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; border-top: 1px solid var(--line); padding-top: 18px; }
+.facts div { display: grid; gap: 2px; align-content: start; }
+.facts span { font-size: 12px; color: var(--muted); font-weight: 700; }
+.facts small { color: var(--muted); }
+
+.split { display: grid; gap: 20px; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: start; }
+.split h2 { margin-bottom: 16px; }
+.split .map { height: 460px; }
+.position { margin: 12px 0 0; font-weight: 700; font-size: 14px; }
+
+@media (max-width: 860px) {
+  .split, .facts { grid-template-columns: minmax(0, 1fr); }
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .split .map { height: 340px; }
+}
+@media (max-width: 520px) {
+  .hero form { flex-direction: column; }
+  .steps { font-size: 10.5px; }
+}
+
+.description { margin: 10px 0 0; color: var(--muted); }
+.column { display: grid; gap: 20px; align-content: start; min-width: 0; }
+.docs ul { margin: 0; padding-left: 18px; overflow-wrap: anywhere; }
+.foot { text-align: center; padding: 0 16px 28px; font-size: 13px; color: var(--muted); }
+main.account { margin-top: 32px; }
+.authcard { width: min(420px, 100%); margin: 0 auto; display: grid; gap: 14px; }
+.formmsg { margin: 0; font-weight: 700; } .formmsg.is-error { color: var(--red-deep); }
+.textbtn { background: none; border: 0; padding: 0; color: var(--red-deep); text-decoration: underline; cursor: pointer; font: inherit; }
+.mine { list-style: none; margin: 18px 0 0; padding: 0; }
+.mine li { display: grid; grid-template-columns: 1.2fr 1.5fr 1fr auto; gap: 10px; align-items: center; padding: 13px 0; border-top: 1px solid var(--line); }
+.mine a { font-weight: 800; }
+@media (max-width: 700px) { .mine li { grid-template-columns: minmax(0, 1fr); gap: 4px; justify-items: start; } }
