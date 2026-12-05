@@ -121,7 +121,7 @@ page('contact', {
   body: `<section class="section">
   <div class="container">
     <div class="contactgrid">
-      ${contactCard('phone', 'Call us', '+1 256-792-3163', 'tel:+12567923163')}
+      ${contactCard('phone', 'Call us', '+1 307 533 2547', 'tel:+13075332547')}
       ${contactCard('mail', 'Email us', 'mail@trustlogixs.com', 'mailto:mail@trustlogixs.com')}
       ${contactCard('clock', 'Opening hours', 'Mon &ndash; Sat, 8:00 AM &ndash; 6:00 PM')}
       ${contactCard('pin', 'Location', 'Alabama, United States')}
@@ -178,7 +178,7 @@ const prose = (html) => html
 const aside = (items) => `<aside class="side-col">${items}
       <div class="side-card side-card--dark">
         <h2>Need help shipping?</h2>
-        <p>Call <a href="tel:+12567923163">+1 256-792-3163</a> or email <a href="mailto:mail@trustlogixs.com">mail@trustlogixs.com</a>.</p>
+        <p>Call <a href="tel:+13075332547">+1 307 533 2547</a> or email <a href="mailto:mail@trustlogixs.com">mail@trustlogixs.com</a>.</p>
         <a class="btn btn--red" href="/contact">Contact us</a>
       </div>
     </aside>`;

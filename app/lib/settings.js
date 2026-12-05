@@ -7,7 +7,7 @@ export const CATEGORIES = {
 
 export const DEFAULTS = {
   company: {
-    name: 'TrustLogix Global', tagline: 'Global Shipping Services', phone: '+1 256-792-3163', address: '',
+    name: 'TrustLogix Global', tagline: 'Global Shipping Services', phone: '+1 307 533 2547', address: '',
     website: 'https://trustlogixs.com', support_email: 'mail@trustlogixs.com', logo_document_id: null,
   },
   shipment: {
